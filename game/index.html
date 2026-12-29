@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<meta name="color-scheme" content="dark"/>
+<title>FROSTBITE ALLEY</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background: #0b1626;
+  }
+  #game {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    touch-action: none;
+  }
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  canvas:focus {
+    outline: none;
+  }
+</style>
+</head>
+<body>
+  <canvas id="game" tabindex="0" aria-label="FROSTBITE ALLEY curling game. A horizontal ice sheet where stones are thrown from left to right toward the house rings on the right. Aim your throw by holding the mouse to set power, press the C key or the curl handles to curl the stone left or right, and click or press Enter to release. While a stone is sliding you may click-and-drag or hold Shift to sweep, which straightens and speeds it up. Score your own end by getting the closest stones to the center. The team on hammer throws last in an end. Use Escape to pause, M to mute, P to toggle two player mode, and R to reset the match. Two people can share this keyboard: player one aims with the mouse, and in two player mode both sides take alternating throws at the house. Full curl, collision, and sweeping physics are simulated for a deep, readable rally. There are no online services or external media in this game." role="application"></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
